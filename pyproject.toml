@@ -1,0 +1,12 @@
+[project]
+name = "deadlift-controller"
+version = "0.1.0"
+description = "Deadlift-controlled keyboard input using MediaPipe pose detection"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "mediapipe>=0.10.32",
+    "numpy>=2.0.0",
+    "opencv-python>=4.10.0",
+    "pynput>=1.7.6",
+]
